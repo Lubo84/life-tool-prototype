@@ -215,7 +215,6 @@ export function Toast({ message }: { message: string }) {
 export function DevMemberSwitch() {
   const { allMembers, memberKey, go } = useLife();
   const location = useLocation();
-  const enabled = import.meta.env.DEV;
   const options = useMemo(
     () =>
       Object.entries(allMembers)
@@ -226,8 +225,6 @@ export function DevMemberSwitch() {
         })),
     [allMembers],
   );
-
-  if (!enabled) return null;
 
   return (
     <div className="fixed bottom-3 left-1/2 z-40 flex -translate-x-1/2 items-center gap-1 rounded-full border border-hp-navy/10 bg-white/95 p-1 text-xs shadow-card backdrop-blur">
