@@ -1,0 +1,53 @@
+[
+  {
+    "memberId": "HP-349201",
+    "firstName": "Linda",
+    "lastName": "Chen",
+    "dateOfBirth": "1961-10-14",
+    "email": "linda.chen@example.com",
+    "phone": "0412 345 120",
+    "postcode": "2042",
+    "state": "NSW",
+    "address": "28 Darley Street, Newtown NSW 2042",
+    "superBalance": 185000,
+    "currentInvestmentOption": "Balanced",
+    "hasSpouse": false,
+    "spouseName": null,
+    "spouseSuperBalance": null,
+    "homeownerStatus": "renter"
+  },
+  {
+    "memberId": "HP-718044",
+    "firstName": "Tom",
+    "lastName": "Hayes",
+    "dateOfBirth": "1958-02-18",
+    "email": "tom.hayes@example.com",
+    "phone": "0400 120 565",
+    "postcode": "4101",
+    "state": "QLD",
+    "address": "16 Cordelia Street, South Brisbane QLD 4101",
+    "superBalance": 420000,
+    "currentInvestmentOption": "Balanced",
+    "hasSpouse": true,
+    "spouseName": "Susan",
+    "spouseSuperBalance": 180000,
+    "homeownerStatus": "owner_outright"
+  },
+  {
+    "memberId": "HP-583922",
+    "firstName": "Margaret",
+    "lastName": "Walker",
+    "dateOfBirth": "1958-11-05",
+    "email": "margaret.walker@example.com",
+    "phone": "0438 445 928",
+    "postcode": "3121",
+    "state": "VIC",
+    "address": "72 Burnley Street, Richmond VIC 3121",
+    "superBalance": 850000,
+    "currentInvestmentOption": "Growth",
+    "hasSpouse": true,
+    "spouseName": "David",
+    "spouseSuperBalance": 400000,
+    "homeownerStatus": "owner_outright"
+  }
+]

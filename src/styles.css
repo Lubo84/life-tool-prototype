@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #212121;
+  background: #ffffff;
+  font-family: Tahoma, Geneva, Verdana, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  border: 0;
+}
+
+svg {
+  stroke-width: 2;
+}
+
+.hostplus-cross {
+  display: inline-block;
+  height: 34px;
+  position: relative;
+  width: 34px;
+}
+
+.hostplus-cross::before,
+.hostplus-cross::after {
+  background: #ffd000;
+  border-radius: 2px;
+  content: "";
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.hostplus-cross::before {
+  height: 34px;
+  width: 10px;
+}
+
+.hostplus-cross::after {
+  height: 10px;
+  width: 34px;
+}
+
+.life-range {
+  --range-value: 50%;
+  appearance: none;
+  background: linear-gradient(90deg, #ffd000 0 var(--range-value), #f2f2f2 var(--range-value) 100%);
+  border-radius: 999px;
+  height: 8px;
+  outline: none;
+}
+
+.life-range::-webkit-slider-thumb {
+  appearance: none;
+  background: radial-gradient(circle at center, #ffffff 0 42%, #002855 44% 100%);
+  border: 0;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(0, 40, 85, 0.24);
+  cursor: pointer;
+  height: 24px;
+  width: 24px;
+}
+
+.life-range::-moz-range-thumb {
+  background: radial-gradient(circle at center, #ffffff 0 42%, #002855 44% 100%);
+  border: 0;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(0, 40, 85, 0.24);
+  cursor: pointer;
+  height: 24px;
+  width: 24px;
+}
+
+.life-range:focus-visible {
+  outline: 2px solid #ffd000;
+  outline-offset: 5px;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.72);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-rise {
+  animation: rise 420ms ease both;
+}
+
+.animate-pop {
+  animation: pop 520ms ease both;
+}
